@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "brute-force",
+	"version": "${version}",
+	"name": "Brute Force",
+	"description": "Brute forcer for slimestone",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/brute-force/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.pingu.bruteforce.BruteForce"
+		],
+		"fabric-datagen": [
+			"net.pingu.bruteforce.BruteForceDataGenerator"
+		],
+		"client": [
+			"net.pingu.bruteforce.BruteForceClient"
+		]
+	},
+	"mixins": [
+		"brute-force.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.5",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
